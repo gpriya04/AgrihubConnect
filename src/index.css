@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 45 30% 97%;
+    --foreground: 150 25% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 150 25% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 150 25% 10%;
+
+    --primary: 145 45% 28%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 38 85% 52%;
+    --secondary-foreground: 38 85% 12%;
+
+    --muted: 140 12% 92%;
+    --muted-foreground: 150 10% 45%;
+
+    --accent: 85 55% 42%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 140 15% 88%;
+    --input: 140 15% 88%;
+    --ring: 145 45% 28%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 145 35% 15%;
+    --sidebar-foreground: 140 15% 90%;
+    --sidebar-primary: 85 55% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 145 30% 22%;
+    --sidebar-accent-foreground: 140 15% 92%;
+    --sidebar-border: 145 25% 25%;
+    --sidebar-ring: 85 55% 50%;
+
+    /* Custom tokens */
+    --earth: 25 45% 35%;
+    --earth-foreground: 25 30% 95%;
+    --harvest: 38 85% 52%;
+    --harvest-foreground: 38 85% 12%;
+    --leaf: 145 45% 28%;
+    --leaf-light: 140 35% 90%;
+    --sky: 200 65% 55%;
+
+    --gradient-hero: linear-gradient(135deg, hsl(145 45% 28%), hsl(85 55% 42%));
+    --gradient-harvest: linear-gradient(135deg, hsl(38 85% 52%), hsl(25 70% 50%));
+    --gradient-earth: linear-gradient(135deg, hsl(25 45% 35%), hsl(145 45% 28%));
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%), hsl(140 12% 97%));
+
+    --shadow-soft: 0 2px 15px -3px hsl(145 45% 28% / 0.08);
+    --shadow-card: 0 4px 20px -4px hsl(145 45% 28% / 0.1);
+    --shadow-elevated: 0 10px 40px -8px hsl(145 45% 28% / 0.15);
+
+    --font-display: 'Fraunces', serif;
+    --font-body: 'DM Sans', sans-serif;
+  }
+
+  .dark {
+    --background: 150 20% 6%;
+    --foreground: 140 15% 92%;
+
+    --card: 150 18% 10%;
+    --card-foreground: 140 15% 92%;
+
+    --popover: 150 18% 10%;
+    --popover-foreground: 140 15% 92%;
+
+    --primary: 145 45% 40%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 38 70% 45%;
+    --secondary-foreground: 38 85% 95%;
+
+    --muted: 150 15% 15%;
+    --muted-foreground: 140 10% 55%;
+
+    --accent: 85 45% 35%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 150 15% 18%;
+    --input: 150 15% 18%;
+    --ring: 145 45% 40%;
+
+    --sidebar-background: 150 20% 8%;
+    --sidebar-foreground: 140 15% 85%;
+    --sidebar-primary: 85 55% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 150 18% 14%;
+    --sidebar-accent-foreground: 140 15% 90%;
+    --sidebar-border: 150 15% 18%;
+    --sidebar-ring: 85 55% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .text-gradient-hero {
+    background: var(--gradient-hero);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .bg-gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .bg-gradient-harvest {
+    background: var(--gradient-harvest);
+  }
+
+  .bg-gradient-earth {
+    background: var(--gradient-earth);
+  }
+
+  .bg-gradient-card {
+    background: var(--gradient-card);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+}
